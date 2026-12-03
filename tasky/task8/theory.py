@@ -11,4 +11,9 @@ for val in product("ФОКУС", repeat = 5):
 for pos, val in enumerate(product("ФОКУС", repeat = 5)):
     val = "".join(val)
     print(val)
-
+#
+print(permutations("12"))
+print(*set(permutations("12")))
+ # формирует всевомоные перестрановки
+for val in set(permutations("12")):
+    val = "".join(val) #
