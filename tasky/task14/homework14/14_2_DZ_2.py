@@ -8,4 +8,4 @@ for x in p[:16]:
     num5 = int(f"9{x}82{x}{x}181",16)
     num = num1+num2+num3+num4+num5
     if num%15 == 0:
-        print(x,num//26)
+        print(x,num//15)
